@@ -2,7 +2,7 @@
 description: "Mensagens de Amor â€” amor e romance todos os dias."
 publish_to: 'none'
 
-version: 1.0.1+4
+version: 1.0.1+5
 
 environment:
   sdk: ^3.12.1
