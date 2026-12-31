@@ -15,7 +15,7 @@ import 'image_editor_screen.dart';
 import 'settings_screen.dart';
 import '../services/rate_prompt.dart';
 
-/// Casca principal com as 4 abas: Início, Categorias, Favoritos, Mais.
+/// Casca principal com as 5 abas: Início, Categorias, Nós, Favoritos, Mais.
 /// Banner nas listas; intersticial ao trocar de aba (com trava no AdsService);
 /// FAB "Criar imagem" na Início.
 class MainShell extends StatefulWidget {

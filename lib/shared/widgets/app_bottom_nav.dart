@@ -5,8 +5,8 @@ import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_text_styles.dart';
 import '../../l10n/strings.dart';
 
-/// Navegação inferior: Início (selecionado/dourado), Explorar, Favoritos,
-/// Ajustes. Respeita a área segura e não cobre o conteúdo.
+/// Navegação inferior (5 abas): Início, Categorias, Nós, Favoritos, Mais.
+/// Índices alinhados ao IndexedStack do MainShell. Respeita a área segura.
 class AppBottomNav extends StatelessWidget {
   const AppBottomNav({
     super.key,
@@ -21,9 +21,12 @@ class AppBottomNav extends StatelessWidget {
   Widget build(BuildContext context) {
     final t = T.of(context);
     final p = Palette.of(context);
+    // 5 abas alinhadas ao IndexedStack do MainShell:
+    // Início(0) · Categorias(1) · Nós(2) · Favoritos(3) · Mais(4).
     final items = <(IconData, String)>[
       (LucideIcons.house, t.navHome),
       (LucideIcons.layoutGrid, t.navCategories),
+      (LucideIcons.heartHandshake, t.navCouple),
       (LucideIcons.heart, t.navFavorites),
       (LucideIcons.menu, t.navMore),
     ];
@@ -44,7 +47,7 @@ class AppBottomNav extends StatelessWidget {
                     icon: items[i].$1,
                     label: items[i].$2,
                     selected: i == currentIndex,
-                    showBadge: i == 3,
+                    showBadge: i == 2,
                     onTap: () => onTap(i),
                   ),
                 ),
