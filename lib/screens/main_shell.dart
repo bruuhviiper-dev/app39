@@ -44,7 +44,6 @@ class _MainShellState extends State<MainShell> {
   @override
   Widget build(BuildContext context) {
     final t = T.of(context);
-    final showBanner = _index == 1 || _index == 3;
     return Scaffold(
       body: IndexedStack(
         index: _index,
@@ -73,7 +72,7 @@ class _MainShellState extends State<MainShell> {
       bottomNavigationBar: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-          if (showBanner) const BannerAdWidget(),
+          const BannerAdWidget(),
           AppBottomNav(currentIndex: _index, onTap: _select),
         ],
       ),
